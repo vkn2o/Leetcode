@@ -6,6 +6,7 @@ All the Leetcode problems that i have solved are pushed to this repo. The proble
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/vkn2o/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vkn2o/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 ## String
 |  |
@@ -28,4 +29,8 @@ All the Leetcode problems that i have solved are pushed to this repo. The proble
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/vkn2o/Leetcode/tree/master/0005-longest-palindromic-substring) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/vkn2o/Leetcode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
